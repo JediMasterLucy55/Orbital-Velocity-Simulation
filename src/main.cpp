@@ -1,9 +1,9 @@
 #include <iostream>
 #include <cmath>
 
-int initialVelocity;
-int finalVelocity;
-int yPosition;
+double initialVelocity;
+double finalVelocity;
+double yPosition;
 double acceleration = 9.80665;
 
 int timeTick(int t) {
@@ -11,7 +11,7 @@ int timeTick(int t) {
     return t;
 }
 
-double calculateFinalVelocity(int v_0, double a, int y) {
+double calculateFinalVelocity(double v_0, double a, double y) {
     double v_f = sqrt((v_0 * v_0) + (2 * a * y));
     return v_f;
 }
