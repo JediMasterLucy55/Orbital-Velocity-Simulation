@@ -1,13 +1,12 @@
 #include <iostream>
 #include <cmath>
 
-int time = 0;
 int initialVelocity;
 int finalVelocity;
 int yPosition;
 double acceleration = 9.80665;
 
-int time(int t) {
+int timeTick(int t) {
     t++;;
     return t;
 }
